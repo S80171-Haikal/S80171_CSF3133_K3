@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <!-- Link to External CSS Stylesheet -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+    <!-- Fixed Left Side Navigation Bar -->
+    <nav class="sidenav" aria-label="Primary Navigation">
+        <div class="nav-brand">KampusFit</div>
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Content Container (Offset to prevent overlap with fixed sidebar) -->
+    <div class="main-content">
+
+        <!-- Full-Width Banner with Semi-Transparent RGBA Text Overlay -->
+        <header class="banner">
+            <img src="imgB/banner.jpg" alt="KampusFit student athletes exercising together">
+            <div class="banner-overlay">
+                <h1>KampusFit</h1>
+                <p>Train Together, Grow Stronger Every Day</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="section-container">
+            <h2>About KampusFit</h2>
+            <p>
+                KampusFit is the official student health and fitness community dedicated to helping
+                university students stay active, build endurance, and relieve academic stress.
+                Whether you are a beginner or a seasoned athlete, our weekly group workouts,
+                outdoor runs, and wellness workshops welcome every fitness level.
+            </p>
+            <div class="highlights">
+                <div class="highlight-box">
+                    <h3>Weekly Sessions</h3>
+                    <p>Guided cardio, strength, and mobility training every Tuesday and Thursday.</p>
+                </div>
+                <div class="highlight-box">
+                    <h3>All Skill Levels</h3>
+                    <p>Scalable routines tailored for beginners and experienced fitness enthusiasts.</p>
+                </div>
+                <div class="highlight-box">
+                    <h3>Campus Events</h3>
+                    <p>Charity fun runs, inter-faculty fitness challenges, and nutrition talks.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Coach Section with Profile Card -->
+        <section id="coach" class="section-container section-alt">
+            <h2>Meet the Coach</h2>
+            <div class="profile-card">
+                <img src="imgB/coach.jpeg" alt="Coach Haikal Syahman" class="profile-img">
+                <h3>Haikal Syahman</h3>
+                <p class="coach-title">Head Fitness &amp; Conditioning Coach</p>
+                <p class="coach-bio">
+                    Certified strength and conditioning specialist with 6 years of experience coaching
+                    university athletes and leading community wellness programs.
+                </p>
+                <!-- Social Media Links -->
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </div>
+                <!-- Contact Button -->
+                <button type="button" id="contact-btn" class="contact-btn">Contact</button>
+                <p id="coach-contact-info" class="coach-contact-info"></p>
+            </div>
+        </section>
+
+        <!-- Join Section: Progress Bar & Sign-Up Form Placed Over a Background Image -->
+        <section id="join" class="join-section">
+            <div class="form-card">
+                <h2>Join KampusFit</h2>
+                <p class="form-subtitle">Complete all four fields below to register for membership.</p>
+
+                <!-- Form Completion Progress Bar -->
+                <div class="progress-wrapper">
+                    <div class="progress-header">
+                        <span>Form Completion:</span>
+                        <strong id="progress-text">0%</strong>
+                    </div>
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-bar">0%</div>
+                    </div>
+                    <p id="ready-message" class="ready-message"></p>
+                </div>
+
+                <!-- Membership Sign-Up Form -->
+                <form id="membership-form">
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="e.g., Aina Sofea" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail Address</label>
+                        <input type="email" id="email" name="email" placeholder="e.g., aina@student.umt.edu.my" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="e.g., 012-3456789" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="activity">Preferred Activity</label>
+                        <select id="activity" name="activity" required>
+                            <option value="">-- Choose an activity --</option>
+                            <option value="cardio">Cardio &amp; HIIT</option>
+                            <option value="strength">Strength &amp; Conditioning</option>
+                            <option value="running">Campus Outdoor Running</option>
+                            <option value="yoga">Yoga &amp; Mobility</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit Membership</button>
+                </form>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Link to External JavaScript File -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>

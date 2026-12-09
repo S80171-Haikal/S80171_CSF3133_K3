@@ -1,0 +1,392 @@
+/* Global Reset & Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+/* Fixed Vertical Side Navigation on the Left */
+.sidenav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 190px;
+    height: 100%;
+    background-color: #111827;
+    padding-top: 24px;
+    z-index: 1000;
+}
+
+.nav-brand {
+    color: #f97316;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 0 20px 20px 20px;
+    border-bottom: 1px solid #374151;
+    margin-bottom: 12px;
+}
+
+.sidenav a {
+    display: block;
+    color: #f3f4f6;
+    text-decoration: none;
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.25s ease, padding-left 0.25s ease, color 0.25s ease;
+}
+
+/* Hover Effect for Side Navigation Links */
+.sidenav a:hover {
+    background-color: #f97316;
+    color: #ffffff;
+    padding-left: 28px;
+}
+
+/* Offset Main Content so Fixed Sidebar Never Covers Page Content */
+.main-content {
+    margin-left: 190px;
+}
+
+/* Full-Width Banner & Semi-Transparent RGBA Center Overlay */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 360px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(17, 24, 39, 0.72);
+    color: #ffffff;
+    padding: 24px 36px;
+    border-radius: 8px;
+    text-align: center;
+    width: 80%;
+    max-width: 560px;
+}
+
+.banner-overlay h1 {
+    margin: 0 0 8px 0;
+    font-size: 36px;
+    color: #fb923c;
+}
+
+.banner-overlay p {
+    margin: 0;
+    font-size: 18px;
+}
+
+/* General Content Sections */
+.section-container {
+    padding: 48px 32px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.section-alt {
+    background-color: #f9fafb;
+    max-width: 100%;
+}
+
+.section-container h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 24px;
+    color: #111827;
+}
+
+.highlights {
+    display: flex;
+    gap: 20px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+.highlight-box {
+    flex: 1 1 220px;
+    background-color: #fff7ed;
+    border-left: 4px solid #f97316;
+    padding: 16px;
+    border-radius: 6px;
+}
+
+.highlight-box h3 {
+    margin: 0 0 8px 0;
+    color: #c2410c;
+}
+
+/* Coach Profile Card */
+.profile-card {
+    background-color: #ffffff;
+    max-width: 380px;
+    margin: 0 auto;
+    padding: 28px 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #f97316;
+    margin-bottom: 14px;
+}
+
+.profile-card h3 {
+    margin: 0 0 4px 0;
+    font-size: 22px;
+}
+
+.coach-title {
+    margin: 0 0 12px 0;
+    color: #ea580c;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.coach-bio {
+    font-size: 14px;
+    color: #4b5563;
+    margin-bottom: 18px;
+}
+
+.social-links {
+    margin-bottom: 18px;
+}
+
+.social-links a {
+    display: inline-block;
+    margin: 0 8px;
+    color: #111827;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    border-bottom: 2px solid #f97316;
+    padding-bottom: 2px;
+}
+
+.social-links a:hover {
+    color: #ea580c;
+}
+
+.contact-btn {
+    background-color: #111827;
+    color: #ffffff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.contact-btn:hover {
+    background-color: #f97316;
+}
+
+.coach-contact-info {
+    margin: 12px 0 0 0;
+    font-size: 13px;
+    color: #15803d;
+    font-weight: bold;
+}
+
+/* Join Section: Form Placed Over Background Image */
+.join-section {
+    background-image: url("join-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 56px 24px;
+}
+
+.form-card {
+    background-color: rgba(255, 255, 255, 0.94);
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 32px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.form-card h2 {
+    margin: 0 0 6px 0;
+    text-align: center;
+    color: #111827;
+}
+
+.form-subtitle {
+    text-align: center;
+    color: #4b5563;
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Progress Bar Above the Form */
+.progress-wrapper {
+    margin-bottom: 20px;
+}
+
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.progress-container {
+    width: 100%;
+    height: 22px;
+    background-color: #e5e7eb;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #16a34a;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 22px;
+    transition: width 0.3s ease;
+}
+
+.ready-message {
+    margin: 8px 0 0 0;
+    text-align: center;
+    font-weight: bold;
+    color: #15803d;
+    min-height: 22px;
+}
+
+/* Form Inputs & Submit Button */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #9ca3af;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #f97316;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #f97316;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+}
+
+.submit-btn:hover {
+    background-color: #ea580c;
+}
+
+/* Responsive Media Query for Screens Narrower Than 768px */
+@media screen and (max-width: 767px) {
+    .sidenav {
+        width: 110px;
+        padding-top: 16px;
+    }
+
+    .nav-brand {
+        font-size: 16px;
+        padding: 0 10px 12px 10px;
+    }
+
+    .sidenav a {
+        padding: 12px 10px;
+        font-size: 14px;
+    }
+
+    .sidenav a:hover {
+        padding-left: 16px;
+    }
+
+    .main-content {
+        margin-left: 110px;
+    }
+
+    .banner {
+        height: 260px;
+    }
+
+    .banner-overlay {
+        width: 90%;
+        padding: 16px;
+    }
+
+    .banner-overlay h1 {
+        font-size: 24px;
+    }
+
+    .banner-overlay p {
+        font-size: 14px;
+    }
+
+    .join-section {
+        padding: 28px 12px;
+    }
+
+    .form-card {
+        width: 100%;
+        padding: 20px 16px;
+        background-color: rgba(255, 255, 255, 0.97);
+    }
+
+    .form-group input,
+    .form-group select {
+        font-size: 16px;
+    }
+}

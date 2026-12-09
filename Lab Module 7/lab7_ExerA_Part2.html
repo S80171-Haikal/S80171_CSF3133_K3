@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>EcoKampus Volunteer Day</title>
+    <!-- Link external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!-- Error 1 (CSS .banner): Changed position from static to relative so .banner-text centers inside the banner -->
+    <!-- Error 2 (HTML img src): Changed image file extensions from .png to .jpg to match required filenames -->
+    <!-- Error 3 (JS showSlides): Changed getElementsByClassName("slides") to "slide" to match HTML class name -->
+    <!-- Error 4 (JS showSlides): Changed slides[slideIndex] to slides[slideIndex - 1] for zero-based indexing -->
+    <!-- Error 5 (JS showSlides): Changed setTimeout(showSlides(), 3000) to setTimeout(showSlides, 3000) -->
+    <!-- Error 6 (JS progress): Changed getElementById("Join") to "join" to match lowercase button id -->
+    <!-- Error 7 (JS progress): Changed condition from progress <= 100 to progress < 100 so bar stops at 100% -->
+    <!-- Error 8 (JS progress): Appended "%" unit to progress when setting style.width -->
+    <!-- Error 9 (JS FAQ): Changed querySelector("collapsible") to ".collapsible" to select by class -->
+    <!-- Error 10 (JS FAQ): Changed assignment (=) to strict equality (===) in if (panel.style.display === "block") -->
+
+    <!-- Fixed Vertical Side Navigation (Requirement 5) -->
+    <nav class="sidenav">
+        <a href="#home">Home</a>
+        <a href="#activities">Activities</a>
+        <a href="#registration">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- Main Content Wrapper offset from the fixed side navigation -->
+    <div class="main-content">
+        <!-- Banner Section -->
+        <div id="home" class="banner">
+            <img src="imgA/banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </div>
+
+        <!-- Slideshow Section -->
+        <div id="activities" class="slideshow-section">
+            <div class="slide"><img src="imgA/photo1.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="imgA/photo2.png" alt="Tree planting"></div>
+            <div class="slide"><img src="imgA/photo3.png" alt="Recycling booth"></div>
+        </div>
+
+        <!-- Volunteer Registration Progress Section (Requirement 6) -->
+        <div id="registration" class="section-box">
+            <h2>Volunteer Registration Progress</h2>
+            <p>Current Capacity: <strong id="progress-text">0%</strong></p>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar">0%</div>
+            </div>
+            <div class="button-group">
+                <button id="join" type="button">Join as Volunteer</button>
+                <button id="reset" type="button">Reset</button>
+            </div>
+            <p id="status-message" class="status-msg"></p>
+        </div>
+
+        <!-- Frequently Asked Questions Section with 3 Independent Items (Requirement 7) -->
+        <div id="faq" class="section-box">
+            <h2>Frequently Asked Questions</h2>
+
+            <button class="collapsible" type="button">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+
+            <button class="collapsible" type="button">What should I bring to the event?</button>
+            <div class="content"><p>Please bring a reusable water bottle, sun protection, and comfortable outdoor shoes.</p></div>
+
+            <button class="collapsible" type="button">Will refreshments and merit certificates be provided?</button>
+            <div class="content"><p>Yes, light meals and UMT merit e-certificates will be provided to all registered volunteers.</p></div>
+        </div>
+    </div>
+
+    <!-- Link external JavaScript file -->
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
